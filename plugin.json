@@ -1,0 +1,16 @@
+{
+  "name": "chinese-style",
+  "displayName": "中文自然表达",
+  "version": "1.0.0",
+  "description": "默认使用自然、地道、便于快速阅读的简体中文回复，去掉翻译腔、AI 套话和干扰阅读的装饰性括号。",
+  "author": {
+    "name": "Charlesdaimler",
+    "url": "https://github.com/Charlesdaimler"
+  },
+  "repository": "https://github.com/Charlesdaimler/chinese-style",
+  "suggestedPrompts": [
+    "帮我把这段工作总结改得更自然、更好读",
+    "先给结论再梳理一下这个方案的核心利弊",
+    "用更像真人说话的中文帮我起草一篇文章"
+  ]
+}
