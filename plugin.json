@@ -1,8 +1,8 @@
 {
   "name": "chinese-style",
   "displayName": "中文自然表达",
-  "version": "1.1.0",
-  "description": "跨平台极轻量的常驻中文对话规则：先给结论、去掉翻译腔与 AI 排版噪音，在英文代码语境下也保持稳定自然的简体中文回复。",
+  "version": "1.2.0",
+  "description": "跨平台极轻量的常驻中文规则：日常聊天低负担、温和商量、分步推进；写文档与规则自动切回严谨完整；全场景去翻译腔与排版噪音。",
   "author": {
     "name": "Charlesdaimler",
     "url": "https://github.com/Charlesdaimler"
@@ -10,7 +10,7 @@
   "repository": "https://github.com/Charlesdaimler/chinese-style",
   "suggestedPrompts": [
     "帮我把这段工作总结改得更自然、更好读",
-    "先给结论再梳理一下这个方案的核心利弊",
+    "先简单聊聊这个方案怎么落地，定好方向再写文档",
     "用更像真人说话的中文帮我起草一篇文章"
   ]
 }
