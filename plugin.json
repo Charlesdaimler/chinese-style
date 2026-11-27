@@ -1,8 +1,8 @@
 {
   "name": "chinese-style",
   "displayName": "中文自然表达",
-  "version": "1.0.0",
-  "description": "默认使用自然、地道、便于快速阅读的简体中文回复，去掉翻译腔、AI 套话和干扰阅读的装饰性括号。",
+  "version": "1.1.0",
+  "description": "跨平台极轻量的常驻中文对话规则：先给结论、去掉翻译腔与 AI 排版噪音，在英文代码语境下也保持稳定自然的简体中文回复。",
   "author": {
     "name": "Charlesdaimler",
     "url": "https://github.com/Charlesdaimler"
