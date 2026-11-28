@@ -1,7 +1,7 @@
 {
   "name": "chinese-style",
   "displayName": "中文自然表达",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "跨平台极轻量的常驻中文规则：日常聊天低负担、温和商量、分步推进；写文档与规则自动切回严谨完整；全场景去翻译腔与排版噪音。",
   "author": {
     "name": "Charlesdaimler",
